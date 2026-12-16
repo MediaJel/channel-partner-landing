@@ -1,6 +1,6 @@
 # MediaJel for Channel Partners
 
-An engineering-run landing page for agencies and channel partners interested in managed display campaigns and Attention Signals measurement from MediaJel.
+A landing page for channel partners interested in a white-label platform, managed display campaigns through MediaJel’s DSP, and included view-through attribution.
 
 **[Visit the live site](https://mediajel.github.io/channel-partner-landing/)**
 
