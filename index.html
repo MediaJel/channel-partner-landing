@@ -102,6 +102,11 @@
     summary::after { content: "+"; position: absolute; right: 6px; top: 19px; color: var(--cyan); font-size: 22px; font-weight: 400; }
     details[open] summary::after { content: "−"; }
     details p { padding: 0 40px 22px 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .fit-list { display: grid; gap: 12px; margin: 20px 0 0; padding: 0; list-style: none; }
+    .fit-list li { position: relative; padding-left: 22px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .fit-list li::before { content: "✓"; position: absolute; left: 0; color: var(--green); font-weight: 700; }
+    .fit-note { max-width: 780px; margin: 24px auto 0; color: var(--muted); font-size: 14px; line-height: 1.65; text-align: center; }
     .referral { padding-top: 0; }
     .referral-box { display: flex; align-items: center; justify-content: space-between; gap: 36px; padding: 38px; border: 1px solid rgba(167,139,250,.24); border-radius: 18px; background: linear-gradient(120deg, rgba(124,58,237,.12), rgba(56,189,248,.06)); }
     .referral-copy { max-width: 760px; }
@@ -142,7 +147,7 @@
       .client { padding: 16px; }
       .trust { line-height: 1.8; }
       section { padding: 64px 0; }
-      .cards, .attribution-grid, .steps { grid-template-columns: 1fr; }
+      .cards, .attribution-grid, .fit-grid, .steps { grid-template-columns: 1fr; }
       .card { padding: 22px; }
       .path { padding: 22px; }
       .path-flow { flex-wrap: wrap; }
@@ -282,6 +287,43 @@
           <article class="step"><div class="step-number">02 / CONFIGURE</div><h3>Build the delivery plan</h3><p>We translate campaign goals and regulatory requirements into the delivery plan: structure, budgets, supply, targeting, creative, tracking, and reporting.</p></article>
           <article class="step"><div class="step-number">03 / LAUNCH</div><h3>We run the media</h3><p>MediaJel manages spend, delivery, pacing, and optimization through our DSP while your clients use the white-label platform for visibility and reporting.</p></article>
         </div>
+      </div>
+    </section>
+
+    <section id="partner-fit">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">What makes a strong channel partner</div>
+          <h2>Stay close to the customer. <span>We’ll stay close to the campaign.</span></h2>
+          <p class="section-copy">The strongest channel partnerships combine MediaJel’s platform and managed media operations with an agency’s customer-facing capabilities. We support you through each step and help you build confidence as you go.</p>
+        </div>
+        <div class="fit-grid">
+          <article class="panel path">
+            <div class="path-tag">You bring</div>
+            <h3>Customer knowledge and active participation</h3>
+            <ul class="fit-list">
+              <li>Sell and plan campaigns with your customers.</li>
+              <li>Generate and send tag-placement instructions for attribution.</li>
+              <li>Add or create campaign creatives.</li>
+              <li>Work with customers to meet compliance requirements.</li>
+              <li>Manage expectations and day-to-day communication.</li>
+              <li>Build custom or rich reports from MediaJel data.</li>
+            </ul>
+          </article>
+          <article class="panel path geo">
+            <div class="path-tag">We provide</div>
+            <h3>The platform, media team, and support</h3>
+            <ul class="fit-list">
+              <li>White-label platform and multi-tenant workflows.</li>
+              <li>Our DSP and supply connections.</li>
+              <li>Media, spend, pacing, and optimization managed by our team.</li>
+              <li>Attribution infrastructure and campaign data.</li>
+              <li>Compliance-aware operational guidance.</li>
+              <li>Hands-on support to help your team succeed.</li>
+            </ul>
+          </article>
+        </div>
+        <p class="fit-note"><strong>You do not need a full ad-operations team to get started.</strong> Basic technical capability, willingness to learn, and commitment to staying engaged with the customer are what make a strong candidate. We help you build from there.</p>
       </div>
     </section>
 
