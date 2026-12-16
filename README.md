@@ -2,6 +2,8 @@
 
 An engineering-run landing page for agencies and channel partners interested in managed display campaigns and Attention Signals measurement from MediaJel.
 
+**[Visit the live site](https://mediajel.github.io/channel-partner-landing/)**
+
 ## Preview
 
 Open `index.html` directly in a browser. No installation, build step, framework, backend, or external runtime assets are required.
