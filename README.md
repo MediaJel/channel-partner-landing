@@ -1,6 +1,6 @@
 # MediaJel for Channel Partners
 
-A static landing page for agencies, media companies, and technology partners interested in MediaJel's white-label advertising infrastructure.
+An engineering-run landing page for agencies and channel partners interested in managed display campaigns and Attention Signals measurement from MediaJel.
 
 ## Preview
 
@@ -14,11 +14,12 @@ open index.html
 
 - `index.html` — page content and responsive styles
 - `assets/` — official MediaJel SVG branding
+- `CNAME` — `engineering.mediajel.io` custom domain
 - `.github/workflows/pages.yml` — GitHub Pages deployment
 
 ## Sales CTA
 
-The three partner-call buttons currently open a prefilled email to `hello@mediajel.com`. Replace their `mailto:` links with the preferred scheduling URL when it is available.
+The three partner-call buttons currently open a prefilled email to `hello@mediajel.com` with the subject `Managed display partner call`. Replace their `mailto:` links with the preferred scheduling URL when it is available.
 
 ## Static hosting
 
