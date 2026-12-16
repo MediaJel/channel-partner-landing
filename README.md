@@ -1,6 +1,6 @@
 # MediaJel for Channel Partners
 
-A landing page for channel partners serving regulated businesses with a white-label platform, compliance-aware managed display through MediaJel’s DSP, and included view-through attribution.
+A landing page for channel partners serving regulated businesses with a white-label platform, compliance-aware managed display through MediaJel’s DSP, and included view-through attribution. The page also routes agencies interested in referral partnerships to MediaJel.com.
 
 **[Visit the live site](https://mediajel.github.io/channel-partner-landing/)**
 
