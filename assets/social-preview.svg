@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <title>MediaJel Engineering — White-Label Programmatic for Regulated Businesses</title>
+  <desc>Managed display for channel partners through MediaJel’s DSP, with compliance and view-through attribution included.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090e1a"/>
+      <stop offset="0.55" stop-color="#0d1628"/>
+      <stop offset="1" stop-color="#111b35"/>
+    </linearGradient>
+    <radialGradient id="violetGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#background)"/>
+  <ellipse cx="1120" cy="60" rx="470" ry="420" fill="url(#violetGlow)"/>
+  <ellipse cx="100" cy="640" rx="500" ry="300" fill="url(#cyanGlow)"/>
+  <path d="M0 120H1280M0 240H1280M0 360H1280M0 480H1280M160 0V640M320 0V640M480 0V640M640 0V640M800 0V640M960 0V640M1120 0V640" stroke="#94a3b8" stroke-opacity="0.035"/>
+
+  <image href="mediajel-wordmark-white.svg" x="72" y="43" width="242" height="75"/>
+  <path d="M335 58V104" stroke="#64748b" stroke-opacity="0.5"/>
+  <text x="355" y="87" fill="#94a3b8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">ENGINEERING</text>
+
+  <text x="72" y="177" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3">CHANNEL PARTNER PLATFORM</text>
+  <text x="72" y="261" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.8">White-Label Programmatic</text>
+  <text x="72" y="335" fill="#67e8f9" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.8">for Regulated Businesses</text>
+  <text x="72" y="399" fill="#a3b1c8" font-family="Arial, Helvetica, sans-serif" font-size="24">Managed display for channel partners.</text>
+  <text x="72" y="436" fill="#a3b1c8" font-family="Arial, Helvetica, sans-serif" font-size="24">Compliance and view-through attribution included.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">
+    <rect x="72" y="501" width="132" height="48" rx="10" fill="#38bdf8" fill-opacity="0.09" stroke="#38bdf8" stroke-opacity="0.25"/>
+    <text x="138" y="531" fill="#67e8f9" text-anchor="middle">OUR DSP</text>
+    <rect x="220" y="501" width="166" height="48" rx="10" fill="#86efac" fill-opacity="0.07" stroke="#86efac" stroke-opacity="0.22"/>
+    <text x="303" y="531" fill="#86efac" text-anchor="middle">COMPLIANCE</text>
+    <rect x="402" y="501" width="294" height="48" rx="10" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.25"/>
+    <text x="549" y="531" fill="#c4b5fd" text-anchor="middle">VIEW-THROUGH ATTRIBUTION</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="858" y="128" width="350" height="412" rx="24" fill="#0c1426" fill-opacity="0.94" stroke="url(#cardBorder)"/>
+    <text x="890" y="174" fill="#f8fafc" font-size="16" font-weight="700">Your agency. Your brand.</text>
+    <rect x="1091" y="151" width="88" height="30" rx="7" fill="#86efac" fill-opacity="0.09"/>
+    <text x="1135" y="171" fill="#86efac" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="1">WHITE-LABEL</text>
+
+    <rect x="890" y="207" width="286" height="70" rx="12" fill="#0f1a2e" stroke="#94a3b8" stroke-opacity="0.14"/>
+    <text x="910" y="234" fill="#71809e" font-size="10" font-weight="700" letter-spacing="1.2">PLATFORM</text>
+    <text x="910" y="259" fill="#e2e8f0" font-size="18" font-weight="700">Self-service + reporting</text>
+
+    <rect x="890" y="291" width="286" height="70" rx="12" fill="#0f1a2e" stroke="#94a3b8" stroke-opacity="0.14"/>
+    <text x="910" y="318" fill="#71809e" font-size="10" font-weight="700" letter-spacing="1.2">MANAGED MEDIA</text>
+    <text x="910" y="343" fill="#e2e8f0" font-size="18" font-weight="700">Media + spend managed</text>
+
+    <rect x="890" y="375" width="286" height="70" rx="12" fill="#0f1a2e" stroke="#94a3b8" stroke-opacity="0.14"/>
+    <text x="910" y="402" fill="#71809e" font-size="10" font-weight="700" letter-spacing="1.2">ATTRIBUTION</text>
+    <text x="910" y="427" fill="#e2e8f0" font-size="18" font-weight="700">Included on every campaign</text>
+
+    <path d="M910 479H1156" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="910" cy="479" r="4" fill="#67e8f9"/>
+    <circle cx="1156" cy="479" r="4" fill="#a78bfa"/>
+    <text x="1033" y="510" fill="#94a3b8" font-size="12" text-anchor="middle">IMPRESSIONS → CUSTOMER OUTCOMES</text>
+  </g>
+
+  <text x="72" y="603" fill="#71809e" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2">WE RUN THE MEDIA. YOU GROW THE AGENCY.</text>
+</svg>
