@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A white-label platform and managed display campaigns for channel partners, run through MediaJel’s DSP with view-through attribution included.">
+  <meta name="description" content="A white-label platform and compliance-aware managed display for channel partners serving regulated businesses, run through MediaJel’s DSP with view-through attribution.">
   <meta name="theme-color" content="#090e1a">
-  <title>MediaJel for Channel Partners — White-Label Platform &amp; Managed Display</title>
+  <title>MediaJel for Channel Partners — White-Label, Compliance-Aware Display</title>
   <link rel="icon" href="assets/mediajel-symbol-white.svg" type="image/svg+xml">
   <style>
     :root { --bg:#090e1a; --surface:#0f1a2e; --surface-2:#13213a; --text:#f8fafc; --muted:#a3b1c8; --subtle:#71809e; --line:rgba(148,163,184,.16); --cyan:#67e8f9; --blue:#38bdf8; --violet:#a78bfa; --green:#86efac; --yellow:#fcd34d; }
@@ -118,12 +118,14 @@
       .cards { grid-template-columns: repeat(2, 1fr); }
       .proof { grid-template-columns: 1fr; gap: 25px; }
     }
+    @media (max-width: 800px) {
+      .nav-links a:not(.button) { display: none; }
+    }
     @media (max-width: 680px) {
       .container { width: min(100% - 32px, 1180px); }
       .nav { min-height: 74px; }
       .logo { width: 145px; }
       .brand-lockup span { display: none; }
-      .nav-links a:not(.button) { display: none; }
       .hero-grid { padding: 52px 0 55px; }
       h1 { font-size: 46px; letter-spacing: -2px; }
       .hero-copy { font-size: 17px; }
@@ -153,6 +155,7 @@
       <a class="brand-lockup" href="#top" aria-label="MediaJel Engineering home"><img class="logo" src="assets/mediajel-wordmark-white.svg" alt="MediaJel"><span>ENGINEERING</span></a>
       <div class="nav-links">
         <a href="#platform">Platform</a>
+        <a href="#compliance">Compliance</a>
         <a href="#attribution">Attribution</a>
         <a href="#partnership">Partnership</a>
         <a class="button button-primary button-small" href="mailto:hello@mediajel.com?subject=Managed%20display%20partner%20call">Discuss a display partnership <span aria-hidden="true">→</span></a>
@@ -164,14 +167,14 @@
     <div class="hero" id="top">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">MediaJel Engineering / Channel partnerships</div>
+          <div class="eyebrow">MediaJel Engineering / Regulated advertising partnerships</div>
           <h1>We run the media. <span>You grow the agency.</span></h1>
-          <p class="hero-copy">A white-label platform and managed display service for channel partners. Give clients self-service reporting and campaign visibility while MediaJel manages spend, delivery, pacing, and optimization through our DSP and supply connections.</p>
+          <p class="hero-copy">A white-label platform and managed display service for channel partners serving regulated businesses. Give clients self-service reporting and campaign visibility while MediaJel navigates regulatory requirements and manages spend, delivery, pacing, and optimization through our DSP and supply connections.</p>
           <div class="actions">
             <a class="button button-primary" href="mailto:hello@mediajel.com?subject=Managed%20display%20partner%20call">Discuss a display partnership <span aria-hidden="true">→</span></a>
             <a class="button button-secondary" href="#platform">Explore the partner platform</a>
           </div>
-          <div class="hero-note"><span class="dot"></span>Self-service client experience. Managed media execution. View-through attribution on every campaign.</div>
+          <div class="hero-note"><span class="dot"></span>Compliance-aware campaign operations. Managed media execution. View-through attribution on every campaign.</div>
         </div>
         <div class="panel hero-panel" aria-label="MediaJel channel partner platform diagram">
           <div class="panel-label"><span>Managed display / real systems</span><span class="live">● Privacy by design</span></div>
@@ -180,7 +183,7 @@
             <div class="stack">
               <div class="stack-item"><strong>White-Label Platform</strong><span>Self-service + reporting</span></div>
               <div class="stack-item"><strong>Managed Display</strong><span>Media + spend managed</span></div>
-              <div class="stack-item"><strong>Campaign Operations</strong><span>Pacing + optimization</span></div>
+              <div class="stack-item"><strong>Compliance Operations</strong><span>Review + guardrails</span></div>
               <div class="stack-item"><strong>View-Through Attribution</strong><span>Included on every campaign</span></div>
             </div>
             <div class="measure">
@@ -188,14 +191,14 @@
               <div class="measure-flow"><span>Impressions</span><span>→</span><span>Attribution</span><span>→</span><span>Customer KPIs</span></div>
             </div>
             <div class="metrics">
-              <div class="metric"><strong>40+</strong>integrations</div>
+              <div class="metric"><strong>Regulated</strong>campaign expertise</div>
               <div class="metric"><strong>Our DSP</strong>media + supply</div>
               <div class="metric"><strong>GPC + DNT</strong>tested</div>
             </div>
           </div>
         </div>
       </div>
-      <div class="trust">White-label platform · MediaJel-managed display · View-through attribution</div>
+      <div class="trust">White-label platform · Compliance-aware managed display · View-through attribution</div>
     </div>
 
     <section id="platform">
@@ -203,13 +206,29 @@
         <div class="section-head">
           <div class="eyebrow">The channel partner model</div>
           <h2>Your white-label platform. <span>Our media team and DSP.</span></h2>
-          <p class="section-copy">Offer clients a branded self-service experience for campaign requests, visibility, and reporting. Behind it, MediaJel manages the media, spend, delivery, and optimization as an extension of your agency.</p>
+          <p class="section-copy">Offer clients a branded self-service experience for campaign requests, visibility, and reporting. Behind it, MediaJel manages compliance review, media, spend, delivery, and optimization as an extension of your agency.</p>
         </div>
         <div class="cards">
           <article class="card"><div class="icon">WP</div><h3>White-Label Platform</h3><p>Branded client experiences, campaign requests, reporting, and multi-tenant workflows give clients self-service access under your agency’s brand.</p></article>
           <article class="card"><div class="icon">MD</div><h3>Managed Display</h3><p>MediaJel plans and runs campaigns through our DSP and supply connections, managing budgets, spend, pacing, and delivery for your clients.</p></article>
-          <article class="card"><div class="icon">CO</div><h3>Campaign Operations</h3><p>Our team handles campaign validation, brand safety, operational guardrails, pacing, and ongoing optimization.</p></article>
+          <article class="card"><div class="icon">CO</div><h3>Compliance Operations</h3><p>Our team helps navigate regulatory and platform-policy requirements across creative, targeting, supply, campaign setup, and ongoing delivery.</p></article>
           <article class="card"><div class="icon">VT</div><h3>View-Through Attribution</h3><p>Included on every campaign. Connect ad exposure to subsequent visits, sign-ups, transactions, and revenue with transparent, client-ready reporting.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="compliance">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Compliance-aware managed display</div>
+          <h2>Regulated advertising is complex. <span>We help you navigate it.</span></h2>
+          <p class="section-copy">Regulatory and platform-policy obstacles can decide whether a campaign launches, where it runs, and how it performs. MediaJel works through those requirements with you as part of onboarding, setup, and managed delivery.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">CR</div><h3>Campaign &amp; Creative Review</h3><p>We assess advertiser, market, creative, and landing-page requirements before activation so regulatory issues surface early.</p></article>
+          <article class="card"><div class="icon">AG</div><h3>Audience &amp; Geographic Controls</h3><p>We account for location, audience, and targeting restrictions when building the campaign and selecting delivery settings.</p></article>
+          <article class="card"><div class="icon">SP</div><h3>Supply &amp; Platform Policies</h3><p>We navigate DSP, exchange, and publisher requirements and align supply selection with the campaign’s regulatory needs.</p></article>
+          <article class="card"><div class="icon">TO</div><h3>Transparent Operations</h3><p>You get clear communication about requirements, launch decisions, delivery, spend, and performance throughout the campaign.</p></article>
         </div>
       </div>
     </section>
@@ -250,8 +269,8 @@
           <p class="section-copy">A partner call helps us understand your clients, current stack, and the fastest path to a useful first launch.</p>
         </div>
         <div class="steps">
-          <article class="step"><div class="step-number">01 / CONNECT</div><h3>Map the campaign opportunity</h3><p>We review your client, objectives, audiences, budgets, creative, and measurement requirements to define a practical managed-display launch.</p></article>
-          <article class="step"><div class="step-number">02 / CONFIGURE</div><h3>Build the delivery plan</h3><p>We align campaign structure, budgets, supply, targeting, brand safety, tracking, and reporting with your agency’s operating model.</p></article>
+          <article class="step"><div class="step-number">01 / CONNECT</div><h3>Map the campaign opportunity</h3><p>We review your client, objectives, audiences, budgets, creative, regulatory requirements, and measurement needs to define a practical managed-display launch.</p></article>
+          <article class="step"><div class="step-number">02 / CONFIGURE</div><h3>Build the delivery plan</h3><p>We translate campaign goals and regulatory requirements into the delivery plan: structure, budgets, supply, targeting, creative, tracking, and reporting.</p></article>
           <article class="step"><div class="step-number">03 / LAUNCH</div><h3>We run the media</h3><p>MediaJel manages spend, delivery, pacing, and optimization through our DSP while your clients use the white-label platform for visibility and reporting.</p></article>
         </div>
       </div>
@@ -262,9 +281,10 @@
         <div>
           <div class="eyebrow">Why MediaJel</div>
           <h2>Engineering and media operations <span>behind your agency.</span></h2>
-          <p class="section-copy">Our team runs production advertising operations through our DSP and supply connections, backed by attribution pipelines, multi-tenant workflows, and operational guardrails.</p>
+          <p class="section-copy">Our team runs regulated advertising operations through our DSP and supply connections, backed by compliance workflows, attribution pipelines, multi-tenant workflows, and operational guardrails.</p>
         </div>
         <div class="proof-list">
+          <div class="proof-item"><span class="check">✓</span><div><strong>Regulated-business expertise</strong><span>Regulatory and platform-policy requirements are built into campaign planning and operations.</span></div></div>
           <div class="proof-item"><span class="check">✓</span><div><strong>Managed media delivery</strong><span>Campaign structure, budgets, supply, pacing, optimization, and operational guardrails handled by MediaJel.</span></div></div>
           <div class="proof-item"><span class="check">✓</span><div><strong>Self-service meets managed service</strong><span>Your clients get branded reporting and campaign visibility while our team handles media execution.</span></div></div>
           <div class="proof-item"><span class="check">✓</span><div><strong>View-through attribution included</strong><span>Every campaign connects ad exposure to sessions, sign-ups, transactions, and revenue.</span></div></div>
@@ -282,6 +302,7 @@
         </div>
         <div class="faq">
           <details><summary>Does MediaJel run the media?</summary><p>Yes. This is a managed-media partnership. MediaJel plans and operates campaigns through our DSP and supply connections, including spend, pacing, optimization, and the technical campaign workflow.</p></details>
+          <details><summary>Can you run campaigns for regulated businesses?</summary><p>Yes. We help navigate regulatory and platform-policy requirements across campaign planning, creative, targeting, supply, and delivery. Requirements vary by advertiser and market, so we address them during onboarding and campaign setup.</p></details>
           <details><summary>What can clients do themselves?</summary><p>They use your white-label platform for campaign requests, delivery visibility, and reporting. MediaJel handles media execution and optimization behind the scenes.</p></details>
           <details><summary>Can we present the offering under our own brand?</summary><p>Yes. White-label reporting, branded client experiences, and multi-tenant organization workflows are core parts of the partner platform. Your agency remains central to the client relationship.</p></details>
           <details><summary>What happens on the first call?</summary><p>We discuss your agency, client, campaign objectives, current technology, and measurement requirements. From there, we can identify a practical managed-display launch and the work required.</p></details>
@@ -294,7 +315,7 @@
         <div class="cta-box">
           <div class="eyebrow">MediaJel Engineering / Partner with us</div>
           <h2>Bring us the campaign opportunity. <span>We’ll run the media.</span></h2>
-          <p>Tell us about your agency, your client, and what the campaign needs to achieve. Our engineering and media operations teams will help map the delivery and measurement plan.</p>
+          <p>Tell us about your agency, your client, what the campaign needs to achieve, and which regulatory requirements apply. Our engineering and media operations teams will help map the compliance, delivery, and measurement plan.</p>
           <a class="button button-primary" href="mailto:hello@mediajel.com?subject=Managed%20display%20partner%20call">Discuss a display partnership <span aria-hidden="true">→</span></a>
           <span class="cta-note">A focused conversation about your clients, use case, and fastest path to launch.</span>
         </div>
