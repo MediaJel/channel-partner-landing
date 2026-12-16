@@ -16,7 +16,6 @@ open index.html
 
 - `index.html` — page content and responsive styles
 - `assets/` — official MediaJel SVG branding
-- `CNAME` — `engineering.mediajel.io` custom domain
 - `.github/workflows/pages.yml` — GitHub Pages deployment
 
 ## Sales CTA
