@@ -7,6 +7,7 @@ on:
       - "index.html"
       - "CNAME"
       - "assets/**"
+      - "attention-signals/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -33,6 +34,7 @@ jobs:
           mkdir _site
           cp index.html _site/
           cp -R assets _site/
+          cp -R attention-signals _site/
 
       - uses: actions/configure-pages@v5
 
