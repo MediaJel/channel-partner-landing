@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Attention Signals is MediaJel Engineering’s software-only measurement family for campaign attention and content-to-outcome attribution.">
+  <meta name="theme-color" content="#090e1a">
+  <title>Attention Signals | Software-Only Measurement by MediaJel</title>
+  <link rel="icon" href="../assets/mediajel-symbol-white.svg" type="image/svg+xml">
+  <style>
+    :root { --bg:#090e1a; --surface:#111a2e; --surface-2:#17213a; --text:#f8fafc; --muted:#a3b1c8; --subtle:#71809e; --line:rgba(114,134,184,.18); --cyan:#00baff; --violet:#7240e9; --coral:#ff3e6c; --orange:#f9a428; --peach:#ffbf6b; --lavender:#a8b1ff; --yellow:#ffbf06; --green:#86efac; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    .skip { position: absolute; left: 16px; top: -80px; z-index: 20; padding: 12px 16px; border-radius: 8px; background: #fff; color: #0f172a; }
+    .skip:focus { top: 16px; }
+    :focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+    .container { width: min(1140px, calc(100% - 48px)); margin: 0 auto; }
+    .nav { display: flex; align-items: center; justify-content: space-between; min-height: 88px; border-bottom: 1px solid var(--line); }
+    .brand-lockup { display: flex; align-items: center; gap: 12px; }
+    .brand-lockup span { padding-left: 12px; border-left: 1px solid var(--line); color: var(--subtle); font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+    .logo { width: 174px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; color: var(--muted); font-size: 14px; }
+    .nav-links a:hover { color: #fff; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 0 21px; border: 1px solid transparent; border-radius: 10px; font-size: 14px; font-weight: 700; line-height: 1.2; transition: transform .18s ease, background .18s ease, border-color .18s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--yellow); color: #1b1b1b; box-shadow: 0 12px 30px rgba(255,191,6,.14); }
+    .button-primary:hover { background: #ffd34d; }
+    .button-secondary { border-color: rgba(148,163,184,.3); background: rgba(17,26,46,.65); color: var(--text); }
+    .button-secondary:hover { border-color: var(--cyan); }
+    .button-small { min-height: 40px; padding: 0 15px; font-size: 12px; }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 82% 15%, rgba(255,62,108,.12), transparent 40%), radial-gradient(ellipse at 76% 72%, rgba(249,164,40,.07), transparent 38%), radial-gradient(ellipse at 22% 85%, rgba(0,186,255,.1), transparent 42%); }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 82px 0 76px; }
+    .hero-grid > *, .impact-grid > * { min-width: 0; }
+    .eyebrow { margin-bottom: 17px; color: var(--cyan); font-size: 11px; font-weight: 750; letter-spacing: 1.8px; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 650px; margin-bottom: 22px; font-size: clamp(46px, 5.5vw, 70px); line-height: 1.02; letter-spacing: -3px; }
+    h1 span, h2 span { background: linear-gradient(135deg, var(--cyan), var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-copy { max-width: 580px; margin-bottom: 30px; color: var(--muted); font-size: 18px; line-height: 1.65; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-note { display: flex; align-items: center; gap: 9px; margin-top: 23px; color: var(--subtle); font-size: 12px; line-height: 1.5; }
+    .dot { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px rgba(134,239,172,.45); }
+    .hero-art { margin: 0; }
+    .hero-art img { width: 100%; border: 1px solid rgba(114,64,233,.3); border-radius: 22px; box-shadow: 0 30px 80px rgba(0,0,0,.3); }
+    .hero-art figcaption { max-width: 440px; margin: 15px auto 0; color: var(--subtle); font-size: 12px; line-height: 1.6; text-align: center; }
+    .trust { padding: 19px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--subtle); font-size: 10px; font-weight: 650; letter-spacing: 1.4px; text-align: center; text-transform: uppercase; }
+    section { padding: 88px 0; }
+    .section-head { max-width: 730px; margin-bottom: 42px; }
+    h2 { margin-bottom: 15px; font-size: clamp(32px, 4vw, 46px); line-height: 1.08; letter-spacing: -1.7px; }
+    .section-copy { color: var(--muted); font-size: 17px; line-height: 1.65; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .product { --product-accent:var(--cyan); --product-accent-2:var(--violet); position: relative; display: flex; flex-direction: column; overflow: hidden; padding: 32px; border: 1px solid var(--line); border-radius: 20px; background: rgba(17,26,46,.62); }
+    .product::before { content: ""; position: absolute; inset: 0 0 auto; height: 2px; background: linear-gradient(90deg, var(--product-accent), var(--product-accent-2)); }
+    .product.impact { --product-accent:var(--coral); --product-accent-2:var(--orange); }
+    .product-tag { display: inline-flex; align-self: flex-start; padding: 6px 9px; border-radius: 6px; background: color-mix(in srgb, var(--product-accent) 9%, transparent); color: var(--product-accent); font-size: 10px; font-weight: 750; letter-spacing: 1.3px; text-transform: uppercase; }
+    .impact .product-tag { color: var(--lavender); }
+    .product h3 { margin: 19px 0 12px; font-size: 28px; line-height: 1.15; letter-spacing: -.7px; }
+    .product p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .product a { display: inline-flex; gap: 8px; margin-top: 8px; color: var(--cyan); font-size: 13px; font-weight: 700; }
+    .impact a { color: var(--lavender); }
+    .family-section .section-head .eyebrow { color: var(--coral); }
+    .family-note { max-width: 760px; margin: 26px auto 0; color: var(--subtle); font-size: 13px; line-height: 1.65; text-align: center; }
+    .family-note strong { color: var(--peach); }
+    .feature-list { display: grid; flex: 1; gap: 10px; margin: 22px 0; padding: 0; list-style: none; }
+    .feature-list li { position: relative; padding-left: 21px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+    .feature-list li::before { content: "✓"; position: absolute; left: 0; color: var(--cyan); font-weight: 750; }
+    .impact .feature-list li::before { color: var(--yellow); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 25px; border: 1px solid var(--line); border-radius: 15px; background: rgba(17,26,46,.62); }
+    .icon { display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 22px; border: 1px solid rgba(0,186,255,.24); border-radius: 11px; background: rgba(0,186,255,.07); color: var(--cyan); font-size: 12px; font-weight: 750; }
+    .card h3 { margin-bottom: 10px; font-size: 18px; letter-spacing: -.2px; }
+    .card p { margin-bottom: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .dsp-note { display: flex; align-items: center; justify-content: space-between; gap: 30px; margin-top: 24px; padding: 23px 26px; border: 1px solid rgba(0,186,255,.18); border-radius: 14px; background: rgba(0,186,255,.045); }
+    .dsp-note strong { display: block; margin-bottom: 5px; font-size: 15px; }
+    .dsp-note span { color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .dsp-badge { flex: 0 0 auto; padding: 9px 12px; border-radius: 8px; background: rgba(0,186,255,.09); color: var(--cyan); font-size: 11px; font-weight: 750; letter-spacing: .8px; }
+    .impact-section { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 10% 40%, rgba(114,64,233,.1), transparent 45%), rgba(17,26,46,.24); }
+    .impact-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 52px; align-items: center; }
+    .impact-art { margin: 0; overflow: hidden; border: 1px solid rgba(114,64,233,.3); border-radius: 20px; box-shadow: 0 25px 65px rgba(0,0,0,.25); }
+    .impact-art img { width: 100%; }
+    .impact-copy .eyebrow { color: var(--lavender); }
+    .impact-steps { display: grid; gap: 20px; margin: 28px 0 0; padding: 0; list-style: none; counter-reset: impact; }
+    .impact-steps li { position: relative; padding-left: 45px; counter-increment: impact; }
+    .impact-steps li::before { content: "0" counter(impact); position: absolute; left: 0; top: 1px; color: var(--yellow); font-size: 11px; font-weight: 750; letter-spacing: 1px; }
+    .impact-steps strong { display: block; margin-bottom: 6px; font-size: 15px; }
+    .impact-steps span { color: var(--muted); font-size: 13px; line-height: 1.6; }
+    .value-section .section-head { max-width: 790px; }
+    .value-section .icon { border-color: rgba(255,191,6,.22); background: rgba(255,191,6,.06); color: var(--yellow); }
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; counter-reset: steps; }
+    .step { padding-top: 25px; border-top: 1px solid var(--line); }
+    .step-number { margin-bottom: 16px; color: var(--cyan); font-size: 12px; font-weight: 750; letter-spacing: 1.3px; }
+    .step h3 { margin-bottom: 10px; font-size: 20px; }
+    .step p { color: var(--muted); font-size: 14px; line-height: 1.65; }
+    .faq { max-width: 850px; margin: 0 auto; }
+    details { border-top: 1px solid var(--line); }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { position: relative; padding: 22px 40px 22px 0; cursor: pointer; font-size: 16px; font-weight: 650; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 6px; top: 19px; color: var(--cyan); font-size: 22px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { padding: 0 40px 22px 0; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+    .cta { padding: 30px 0 90px; }
+    .cta-box { position: relative; overflow: hidden; padding: 58px; border: 1px solid rgba(0,186,255,.22); border-radius: 22px; background: radial-gradient(ellipse at 85% 15%, rgba(114,64,233,.24), transparent 45%), radial-gradient(ellipse at 15% 100%, rgba(0,186,255,.13), transparent 45%), #0d1628; text-align: center; }
+    .cta-box h2 { max-width: 740px; margin-left: auto; margin-right: auto; }
+    .cta-box p { max-width: 650px; margin: 0 auto 27px; color: var(--muted); font-size: 16px; line-height: 1.65; }
+    .cta-note { display: block; margin-top: 17px; color: var(--subtle); font-size: 11px; }
+    footer { padding: 28px 0; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; color: var(--subtle); font-size: 12px; }
+    .footer-links { display: flex; gap: 22px; }
+    .footer-links a:hover { color: var(--cyan); }
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 45px; padding-top: 65px; }
+      .hero-copy { max-width: 680px; }
+      .hero-art, .impact-art { max-width: 720px; }
+      .impact-grid { grid-template-columns: 1fr; gap: 42px; }
+    }
+    @media (max-width: 800px) {
+      .nav-links a:not(.button) { display: none; }
+      .cards { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 32px, 1140px); }
+      .nav { min-height: 74px; }
+      .logo { width: 145px; }
+      .brand-lockup span { display: none; }
+      .hero-grid { padding: 52px 0 55px; }
+      h1 { font-size: 46px; letter-spacing: -2px; }
+      .hero-copy { font-size: 17px; }
+      .actions { flex-direction: column; }
+      .actions .button { width: 100%; }
+      .trust { line-height: 1.8; }
+      section { padding: 64px 0; }
+      .product-grid, .steps { grid-template-columns: 1fr; }
+      .product { padding: 25px; }
+      .dsp-note { align-items: flex-start; flex-direction: column; gap: 16px; }
+      .cta-box { padding: 38px 22px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="container">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand-lockup" href="#top" aria-label="MediaJel Engineering home"><img class="logo" src="../assets/mediajel-wordmark-white.svg" alt="MediaJel"><span>ENGINEERING</span></a>
+      <div class="nav-links">
+        <a href="#advertisers">Advertisers</a>
+        <a href="#content-impact">Content Impact</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="button button-primary button-small" href="mailto:dana@mediajel.com?subject=Attention%20Signals">Talk to an Attention Specialist <span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Attention Signals / Software-only measurement products</div>
+          <h1>See what earns attention. <span>Prove what it influences.</span></h1>
+          <p class="hero-copy">Attention Signals is MediaJel Engineering’s measurement software family. Current offerings measure campaign attention for advertisers and connect content consumption to visits, sign-ups, and purchases for media companies.</p>
+          <div class="actions">
+            <a class="button button-primary" href="mailto:dana@mediajel.com?subject=Attention%20Signals">Talk to an Attention Specialist <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#products">Explore the measurement products</a>
+          </div>
+          <div class="hero-note"><span class="dot"></span>Software-only attention and attribution measurement, built around your existing operation.</div>
+        </div>
+        <figure class="hero-art">
+          <img src="../assets/attention-signals-hero.png" width="1200" height="900" alt="Attention Signals software connects campaign attention to media decisions and content readership to customer actions." fetchpriority="high">
+          <figcaption>Campaign attention for advertisers. Content-to-outcome attribution for media companies.</figcaption>
+        </figure>
+      </div>
+      <div class="trust">Software-only measurement · Attention + attribution · Built to grow</div>
+    </div>
+
+    <section class="family-section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The Attention Signals product family</div>
+          <h2>Measurement software built around <span>the value you need to prove.</span></h2>
+          <p class="section-copy">Each Attention Signals offering addresses a distinct measurement question and can stand on its own. Choose the current product that fits your operation, with additional offerings planned for the family.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product">
+            <span class="product-tag">Attention Signals / Advertisers + agencies</span>
+            <h3>For Advertisers</h3>
+            <p>Understand which creatives, placements, and audiences earn attention across campaigns you already run through your DSP.</p>
+            <ul class="feature-list">
+              <li>Adelaide Attention Unit (AU) measurement.</li>
+              <li>Attention comparisons across campaign elements.</li>
+              <li>Insights to guide media optimization.</li>
+            </ul>
+            <a href="#advertisers">Explore Attention Signals <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="product impact">
+            <span class="product-tag">Attention Signals / Media companies</span>
+            <h3>Content Impact</h3>
+            <p>Use MediaJel’s tag to connect content consumption on your site to subsequent actions on another site, giving sponsors and advertisers evidence of your content’s value.</p>
+            <ul class="feature-list">
+              <li>Article, post, and sponsored-content measurement.</li>
+              <li>Visits, sign-ups, and purchases on another site.</li>
+              <li>Evidence for content sales, renewals, and upsells.</li>
+            </ul>
+            <a href="#content-impact">Explore Content Impact <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <p class="family-note"><strong>A growing software family.</strong> Additional Attention Signals offerings will address more measurement use cases over time, without turning the product into a managed-media service.</p>
+      </div>
+    </section>
+
+    <section id="advertisers">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Attention Signals for Advertisers</div>
+          <h2>Your DSP. Your campaigns. <span>A clearer attention signal.</span></h2>
+          <p class="section-copy">Your team keeps its existing DSP, trading operation, and client relationships. Attention Signals adds attention-based performance measurement to help you see which campaign elements earn real human attention and where optimization may create more value.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">CR</div><h3>Creative attention</h3><p>Compare attention across creative variations to understand which executions are more likely to earn and sustain audience attention.</p></article>
+          <article class="card"><div class="icon">PL</div><h3>Placement attention</h3><p>Evaluate attention across placements and supply to identify where your advertising has a stronger opportunity to make an impression that matters.</p></article>
+          <article class="card"><div class="icon">AU</div><h3>Audience attention</h3><p>Compare attention across audiences and use those insights alongside your existing campaign and conversion reporting.</p></article>
+        </div>
+        <div class="dsp-note">
+          <div><strong>Built for teams already buying media.</strong><span>Bring your current campaigns and measurement questions. We help map where attention insight can support your optimization decisions.</span></div>
+          <div class="dsp-badge">ADELAIDE AU MEASUREMENT</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact-section" id="content-impact">
+      <div class="container impact-grid">
+        <figure class="impact-art"><img src="../assets/content-impact-journey.png" width="900" height="650" alt="MediaJel’s tag connects a person reading an article on one site to a visit, sign-up, or purchase on another site." loading="lazy"></figure>
+        <div class="impact-copy">
+          <div class="eyebrow">Attention Signals / Content Impact for media companies</div>
+          <h2>Your content does more than attract readers. <span>Prove what it inspires them to do.</span></h2>
+          <p class="section-copy">MediaJel’s tag helps you connect readers of your articles, posts, and sponsored stories to subsequent actions on another site.</p>
+          <ol class="impact-steps">
+            <li><strong>Measure content consumption</strong><span>Instrument the articles, posts, or sponsored content you want to understand.</span></li>
+            <li><strong>Connect downstream actions</strong><span>Identify subsequent visits, sign-ups, purchases, and other agreed customer actions on another site.</span></li>
+            <li><strong>Report the content’s contribution</strong><span>Show which content was part of the journey and give sponsors a clearer view of the value your audience creates.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-section" id="commercial-value">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Turn readership into evidence</div>
+          <h2>Give the content sales conversation <span>a stronger answer.</span></h2>
+          <p class="section-copy">Reads and impressions describe audience delivery. Content Impact adds a story about what those readers went on to do, helping media companies demonstrate the commercial value of their content.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">01</div><h3>Sell sponsored content</h3><p>Offer sponsors outcome-informed reporting alongside audience reach, reads, and engagement.</p></article>
+          <article class="card"><div class="icon">02</div><h3>Support renewals and upsells</h3><p>Show sponsors how their content contributed to visits, sign-ups, or purchases and identify opportunities to expand the partnership.</p></article>
+          <article class="card"><div class="icon">03</div><h3>Understand valuable topics</h3><p>Compare which articles, posts, and topics appear in journeys to meaningful actions across sponsored and non-sponsored content.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">A focused measurement engagement</div>
+          <h2>Start with the question. <span>Build the measurement plan.</span></h2>
+          <p class="section-copy">The right setup depends on your campaigns, content, sites, and reporting needs. We begin with the decision you need to make or the value you need to demonstrate.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><div class="step-number">01 / MAP</div><h3>Define the measurement question</h3><p>For advertisers, that may be which creatives or placements earn attention. For media companies, it may be which sponsored stories contribute to customer actions.</p></article>
+          <article class="step"><div class="step-number">02 / INSTRUMENT</div><h3>Connect the appropriate signals</h3><p>We map the campaign attention measurement or MediaJel tag implementation to your sites, existing operation, and agreed outcomes.</p></article>
+          <article class="step"><div class="step-number">03 / ACT</div><h3>Turn evidence into decisions</h3><p>Use campaign attention insight in optimization conversations, or use content-to-outcome reporting to demonstrate value to sponsors and advertisers.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head faq">
+          <div class="eyebrow">Common questions</div>
+          <h2>One software family. <span>Distinct measurement use cases.</span></h2>
+        </div>
+        <div class="faq">
+          <details><summary>Do advertisers need to replace their DSP?</summary><p>No. Attention Signals is designed for teams already running campaigns through their own DSP. It adds attention-based measurement to the existing advertising operation.</p></details>
+          <details><summary>What does Adelaide AU measurement add?</summary><p>Adelaide Attention Unit (AU) measurement helps compare attention across creatives, placements, and audiences. It adds an attention-based perspective alongside your existing delivery and outcome reporting.</p></details>
+          <details><summary>Is Content Impact an attention score for ad inventory?</summary><p>No. Content Impact connects content consumption on one site to subsequent actions on another. It is designed to show the value of articles, posts, and sponsored content through downstream customer activity.</p></details>
+          <details><summary>Does Content Impact only apply to sponsored content?</summary><p>No. The same content-to-outcome measurement approach can apply to sponsored and non-sponsored articles and posts, depending on the measurement question and implementation.</p></details>
+          <details><summary>Is Attention Signals a managed-media service?</summary><p>No. Attention Signals is a software-only measurement product family. Your team keeps control of its campaigns, content, and decisions while the products provide attention or attribution measurement.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <div class="eyebrow">Attention Signals / Software-only measurement</div>
+          <h2>Bring us the measurement question. <span>We’ll map the evidence.</span></h2>
+          <p>Tell us about your campaigns, content, sites, and the decisions you need to support. We’ll help identify the right attention or content-attribution approach.</p>
+          <a class="button button-primary" href="mailto:dana@mediajel.com?subject=Attention%20Signals">Talk to an Attention Specialist <span aria-hidden="true">→</span></a>
+          <span class="cta-note">A focused conversation about your current operation and the value you need to measure.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 MediaJel · Attention Signals by MediaJel Engineering.</div>
+      <div class="footer-links"><a href="https://github.com/MediaJel" target="_blank" rel="noopener noreferrer">Engineering on GitHub</a><a href="mailto:dana@mediajel.com">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
