@@ -52,7 +52,6 @@ DEFS = '''
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="campaign" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00baff"/><stop offset="1" stop-color="#7240e9"/></linearGradient>
 <linearGradient id="content" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a88bff"/><stop offset="1" stop-color="#ffbf06"/></linearGradient>
-<linearGradient id="familyWarm" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff3e6c"/><stop offset="1" stop-color="#f9a428"/></linearGradient>
 <radialGradient id="blueHalo"><stop stop-color="#00baff" stop-opacity=".17"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
 <radialGradient id="violetHalo"><stop stop-color="#7240e9" stop-opacity=".18"/><stop offset="1" stop-color="#7240e9" stop-opacity="0"/></radialGradient>
 '''
@@ -78,8 +77,8 @@ def save(name, width, height, body):
 
 
 def hero():
-    body = ['<rect width="1200" height="900" fill="#090e1a"/>', grid(1200, 900), '<ellipse cx="410" cy="290" rx="400" ry="300" fill="url(#blueHalo)"/><ellipse cx="820" cy="650" rx="400" ry="300" fill="url(#violetHalo)"/>', pill(54, 45, 244, "ATTENTION SIGNALS / SOFTWARE", "#1b1b1b", "url(#familyWarm)")]
-    body += [text(55, 161, "FOR ADVERTISERS", 12, "#00baff", 750, spacing=1.8), text(55, 511, "CONTENT IMPACT", 12, "#a8b1ff", 750, spacing=1.8)]
+    body = ['<rect width="1200" height="900" fill="#090e1a"/>', grid(1200, 900), '<ellipse cx="410" cy="290" rx="400" ry="300" fill="url(#blueHalo)"/><ellipse cx="820" cy="650" rx="400" ry="300" fill="url(#violetHalo)"/>', pill(54, 45, 244, "ATTENTION SIGNALS / SOFTWARE")]
+    body += [text(55, 161, "FOR ADVERTISERS", 12, "#00baff", 750, spacing=1.8), text(55, 511, "CONTENT IMPACT", 12, "#a88bff", 750, spacing=1.8)]
     body += [panel(55, 190, 280, 182, "Your campaign", "Existing DSP + trading team", "#00baff", campaign_icon), panel(460, 190, 280, 182, "Attention insight", "Creative · placement · audience", "#7240e9", eye), panel(865, 190, 280, 182, "Media decision", "Compare and optimize", "#ffbf06", decision_icon)]
     body += [panel(55, 540, 280, 182, "Your content", "Articles · posts · sponsorships", "#a88bff", article), panel(460, 540, 280, 182, "Reader journey", "Connected by MediaJel’s tag", "#7240e9", tag_icon), panel(865, 540, 280, 182, "Customer action", "Visit · sign-up · purchase", "#ffbf06", outcome)]
     body += ['''<path d="M335 281h125M740 281h125" stroke="url(#campaign)" stroke-width="3"/><path d="M335 631h125M740 631h125" stroke="url(#content)" stroke-width="3"/>

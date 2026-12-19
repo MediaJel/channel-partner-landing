@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">03 clear path lockup</title><desc id="desc">Attention Signals Clear Path horizontal logo concept</desc><defs>
+<linearGradient id="brand" x1="12" y1="18" x2="116" y2="110" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#00baff"/><stop offset="1" stop-color="#7240e9"/>
+</linearGradient>
+<linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#00baff"/><stop offset="1" stop-color="#a88bff"/>
+</linearGradient>
+</defs><rect width="1200" height="360" fill="#090e1a"/><g transform="translate(55 65) scale(1.65)"><path d="M99 29C88 15 71 14 55 18 39 22 29 31 31 43c2 13 17 16 33 17 18 2 33 7 33 22 0 18-20 29-42 26-17-2-27-10-33-20" fill="none" stroke="url(#brand)" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="99" cy="29" r="8" fill="#00baff"/><circle cx="64" cy="60" r="7" fill="#7240e9"/><circle cx="22" cy="88" r="8" fill="#ffbf06"/></g><text x="305" y="177" fill="#f8fafc" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="72" font-weight="720" letter-spacing="-2" text-anchor="start">Attention</text><text x="615" y="177" fill="url(#wordmark)" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="72" font-weight="430" letter-spacing="-2" text-anchor="start">Signals</text><text x="310" y="224" fill="#a3b1c8" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4" text-anchor="start">MEASUREMENT &amp; ATTRIBUTION</text></svg>

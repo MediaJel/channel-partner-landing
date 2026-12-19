@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">01 focus icon</title><desc id="desc">Attention Signals Focus icon concept</desc><defs>
+<linearGradient id="brand" x1="12" y1="18" x2="116" y2="110" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#00baff"/><stop offset="1" stop-color="#7240e9"/>
+</linearGradient>
+<linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+  <stop stop-color="#00baff"/><stop offset="1" stop-color="#a88bff"/>
+</linearGradient>
+</defs><g transform="translate(0 0) scale(2)"><circle cx="64" cy="64" r="47" fill="none" stroke="url(#brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="220 76" transform="rotate(-42 64 64)"/>
+    <circle cx="64" cy="64" r="28" fill="none" stroke="url(#brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="112 64" transform="rotate(138 64 64)"/>
+    <circle cx="64" cy="64" r="9" fill="url(#brand)"/><circle cx="102" cy="26" r="7" fill="#ffbf06"/></g></svg>
