@@ -70,7 +70,7 @@ def tag_icon(x, y, scale, color):
 
 
 def save(name, width, height, body):
-    source = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc"><title id="title">{name.replace("-", " ")}</title><desc id="desc">Attention Signals and Content Impact measurement illustration.</desc><defs>{DEFS}</defs>{body}</svg>'''
+    source = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc"><title id="title">{name.replace("-", " ")}</title><desc id="desc">Attention Signals measurement illustration for advertisers and publishers.</desc><defs>{DEFS}</defs>{body}</svg>'''
     target = ROOT / f"{name}.svg"
     target.write_text(source)
     subprocess.run(["sips", "-s", "format", "png", str(target), "--out", str(target.with_suffix(".png"))], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
@@ -78,7 +78,7 @@ def save(name, width, height, body):
 
 def hero():
     body = ['<rect width="1200" height="900" fill="#090e1a"/>', grid(1200, 900), '<ellipse cx="410" cy="290" rx="400" ry="300" fill="url(#blueHalo)"/><ellipse cx="820" cy="650" rx="400" ry="300" fill="url(#violetHalo)"/>', pill(54, 45, 244, "ATTENTION SIGNALS / SOFTWARE")]
-    body += [text(55, 161, "FOR ADVERTISERS", 12, "#00baff", 750, spacing=1.8), text(55, 511, "CONTENT IMPACT", 12, "#a88bff", 750, spacing=1.8)]
+    body += [text(55, 161, "FOR ADVERTISERS", 12, "#00baff", 750, spacing=1.8), text(55, 511, "FOR PUBLISHERS", 12, "#a88bff", 750, spacing=1.8)]
     body += [panel(55, 190, 280, 182, "Your campaign", "Existing DSP + trading team", "#00baff", campaign_icon), panel(460, 190, 280, 182, "Attention insight", "Creative · placement · audience", "#7240e9", eye), panel(865, 190, 280, 182, "Media decision", "Compare and optimize", "#ff6b81", decision_icon)]
     body += [panel(55, 540, 280, 182, "Your content", "Articles · posts · sponsorships", "#a88bff", article), panel(460, 540, 280, 182, "Reader journey", "Connected by MediaJel’s tag", "#7240e9", tag_icon), panel(865, 540, 280, 182, "Customer action", "Visit · sign-up · purchase", "#ff6b81", outcome)]
     body += ['''<path d="M335 281h125M740 281h125" stroke="url(#campaign)" stroke-width="3"/><path d="M335 631h125M740 631h125" stroke="url(#content)" stroke-width="3"/>
@@ -88,16 +88,16 @@ def hero():
     save("attention-signals-hero", 1200, 900, "".join(body))
 
 
-def content_impact():
-    body = ['<rect width="900" height="650" fill="#090e1a"/>', grid(900, 650), '<ellipse cx="450" cy="310" rx="400" ry="290" fill="url(#violetHalo)"/>', pill(42, 35, 169, "CONTENT IMPACT", "#a88bff", "#17152b")]
+def publisher_journey():
+    body = ['<rect width="900" height="650" fill="#090e1a"/>', grid(900, 650), '<ellipse cx="450" cy="310" rx="400" ry="290" fill="url(#violetHalo)"/>', pill(42, 35, 169, "FOR PUBLISHERS", "#a88bff", "#17152b")]
     body += ['''<g filter="url(#shadow)"><rect x="58" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/><rect x="600" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#ff6b81" stroke-opacity=".3"/></g>
     <rect x="82" y="161" width="194" height="116" rx="12" fill="#1b1c39"/>''', article(179, 219, .9, "#b7a4ff"), text(88, 320, "ON YOUR SITE", 10, "#a88bff", 750, spacing=1.4), text(88, 352, "Article or sponsored story", 16, "#f1f5f9", 600), text(88, 384, "A person reads your content.", 12, "#8c9bb5", 450)]
     body += [outcome(721, 213, 1.1, "#ff6b81"), text(628, 320, "ON ANOTHER SITE", 10, "#ff6b81", 750, spacing=1.4), text(628, 352, "A meaningful action", 16, "#f1f5f9", 600), text(628, 384, "Visit · sign-up · purchase", 12, "#8c9bb5", 450)]
     body += ['''<path d="M300 306C386 306 375 226 450 226s64 80 150 80" fill="none" stroke="#273149" stroke-width="16" stroke-linecap="round"/><path d="M300 306C386 306 375 226 450 226s64 80 150 80" fill="none" stroke="url(#content)" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
     <circle cx="450" cy="226" r="42" fill="#17152b" stroke="#a88bff" stroke-opacity=".6"/>''', tag_icon(450, 226, .8, "#b7a4ff"), text(450, 306, "MEDIAJEL TAG", 10, "#b7a4ff", 750, "middle", 1.3), text(450, 332, "connects the journey", 12, "#8c9bb5", 450, "middle"), text(450, 551, "Show sponsors what their audience went on to do.", 17, "#e2e8f0", 550, "middle"), text(450, 580, "Evidence for content sales, renewals, and upsells.", 13, "#71809e", 450, "middle")]
-    save("content-impact-journey", 900, 650, "".join(body))
+    save("publisher-journey", 900, 650, "".join(body))
 
 
 if __name__ == "__main__":
     hero()
-    content_impact()
+    publisher_journey()
