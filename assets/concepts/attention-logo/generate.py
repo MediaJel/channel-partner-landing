@@ -5,7 +5,7 @@ import subprocess
 ROOT = Path(__file__).resolve().parent
 CYAN = "#00baff"
 VIOLET = "#7240e9"
-YELLOW = "#ffbf06"
+SALMON = "#ff6b81"
 NAVY = "#090e1a"
 WHITE = "#f8fafc"
 MUTED = "#a3b1c8"
@@ -26,24 +26,24 @@ def label(x, y, value, size=16, fill=WHITE, weight=500, spacing=0, anchor="start
     return f'<text x="{x}" y="{y}" fill="{fill}" font-family="{FONT}" font-size="{size}" font-weight="{weight}" letter-spacing="{spacing}" text-anchor="{anchor}">{escape(value)}</text>'
 
 
-def focus(color="url(#brand)", node=YELLOW):
+def focus(color="url(#brand)", node=SALMON):
     return f'''<circle cx="64" cy="64" r="47" fill="none" stroke="{color}" stroke-width="10" stroke-linecap="round" stroke-dasharray="220 76" transform="rotate(-42 64 64)"/>
     <circle cx="64" cy="64" r="28" fill="none" stroke="{color}" stroke-width="10" stroke-linecap="round" stroke-dasharray="112 64" transform="rotate(138 64 64)"/>
     <circle cx="64" cy="64" r="9" fill="{color}"/><circle cx="102" cy="26" r="7" fill="{node}"/>'''
 
 
-def monogram(color="url(#brand)", node=YELLOW):
+def monogram(color="url(#brand)", node=SALMON):
     return f'''<path d="M22 105 52 32Q64 7 76 32l30 73" fill="none" stroke="{color}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M41 77h46" fill="none" stroke="{color}" stroke-width="11" stroke-linecap="round"/>
     <circle cx="64" cy="77" r="7" fill="{node}"/>'''
 
 
-def path(color="url(#brand)", node=YELLOW):
+def path(color="url(#brand)", node=SALMON):
     return f'''<path d="M99 29C88 15 71 14 55 18 39 22 29 31 31 43c2 13 17 16 33 17 18 2 33 7 33 22 0 18-20 29-42 26-17-2-27-10-33-20" fill="none" stroke="{color}" stroke-width="12" stroke-linecap="round"/>
     <circle cx="99" cy="29" r="8" fill="{CYAN if color == 'url(#brand)' else color}"/><circle cx="64" cy="60" r="7" fill="{VIOLET if color == 'url(#brand)' else color}"/><circle cx="22" cy="88" r="8" fill="{node}"/>'''
 
 
-def waveform(color="url(#brand)", node=YELLOW):
+def waveform(color="url(#brand)", node=SALMON):
     bars = [(22, 18), (36, 36), (50, 56), (64, 78), (78, 56), (92, 36), (106, 18)]
     parts = []
     for x, height in bars:
@@ -69,7 +69,7 @@ def document(name, width, height, body, description, background=None):
     subprocess.run(["sips", "-s", "format", "png", str(target), "--out", str(target.with_suffix(".png"))], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
 
 
-def icon_at(icon, x, y, scale=1, color="url(#brand)", node=YELLOW):
+def icon_at(icon, x, y, scale=1, color="url(#brand)", node=SALMON):
     return f'<g transform="translate({x} {y}) scale({scale})">{icon(color, node)}</g>'
 
 
@@ -106,7 +106,7 @@ def main():
     for position, concept in zip(positions, CONCEPTS):
         number, slug, name, headline, detail, icon = concept
         body.append(card(*position, number, name, headline, detail, icon))
-    body += [label(60, 1345, "Brand color: MediaJel cyan + violet, with a measured yellow signal point.", 16, MUTED, 450), label(60, 1375, "Each direction includes an icon, horizontal lockup, one-color treatment, and small-size proof.", 16, "#71809e", 450)]
+    body += [label(60, 1345, "Brand color: MediaJel cyan + violet, with a measured salmon signal point.", 16, MUTED, 450), label(60, 1375, "Each direction includes an icon, horizontal lockup, one-color treatment, and small-size proof.", 16, "#71809e", 450)]
     document("attention-logo-concepts", 2040, 1420, "".join(body), "Four standalone Attention Signals logo concepts", "#060a13")
 
 

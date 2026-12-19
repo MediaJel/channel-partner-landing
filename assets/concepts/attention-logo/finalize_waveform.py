@@ -28,7 +28,7 @@ def symbol(mono=None):
     bars = [(22, 18), (36, 36), (50, 56), (64, 78), (78, 56), (92, 36), (106, 18)]
     parts = []
     for x, height in bars:
-        fill = mono or ("#ffbf06" if x == 64 else "url(#signal)")
+        fill = mono or ("#ff6b81" if x == 64 else "url(#signal)")
         parts.append(f'<rect x="{x - 4.5}" y="{64 - height / 2}" width="9" height="{height}" rx="4.5" fill="{fill}"/>')
     return "".join(parts)
 
@@ -64,7 +64,7 @@ def main():
     preview += ['<rect x="1020" y="600" width="520" height="370" rx="28" fill="#10192b" stroke="#25314a"/>', '<g transform="translate(1100 665) scale(1.8)">', symbol(), '</g>']
     preview += ['<rect x="1350" y="704" width="96" height="96" rx="20" fill="#f8fafc"/>', '<g transform="translate(1364 718) scale(.53125)">', symbol(NAVY), '</g>', text(1350, 842, "ONE COLOR", 11, MUTED, 700, 1.5)]
     preview += ['<g transform="translate(1368 879) scale(.25)">', symbol(), '</g>', text(1100, 938, "SYMBOL / FAVICON / SMALL SIZE", 11, MUTED, 700, 1.5)]
-    preview += [text(60, 1035, "Seven rounded bars. One clear center. Cyan to violet with a measured yellow signal.", 16, MUTED, 450)]
+    preview += [text(60, 1035, "Seven rounded bars. One clear center. Cyan to violet with a measured salmon signal.", 16, MUTED, 450)]
     save(CONCEPTS / "waveform-final-preview.svg", 1600, 1080, "".join(preview), "Final Attention Signals Waveform logo system", "#060a13")
 
 

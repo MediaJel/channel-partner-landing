@@ -25,7 +25,7 @@ def article(x, y, scale=1, color="#a88bff"):
     </g>'''
 
 
-def outcome(x, y, scale=1, color="#ffbf06"):
+def outcome(x, y, scale=1, color="#ff6b81"):
     return f'''<g transform="translate({x} {y}) scale({scale})" fill="none" stroke="{color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <path d="M-29 27v-54M-29 27h58"/><path d="m-19 12 14-15 12 7 20-25"/><path d="M15-21h12v12"/>
     </g>'''
@@ -51,7 +51,7 @@ DEFS = '''
 <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#020617" flood-opacity=".45"/></filter>
 <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <linearGradient id="campaign" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00baff"/><stop offset="1" stop-color="#7240e9"/></linearGradient>
-<linearGradient id="content" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a88bff"/><stop offset="1" stop-color="#ffbf06"/></linearGradient>
+<linearGradient id="content" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a88bff"/><stop offset="1" stop-color="#ff6b81"/></linearGradient>
 <radialGradient id="blueHalo"><stop stop-color="#00baff" stop-opacity=".17"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
 <radialGradient id="violetHalo"><stop stop-color="#7240e9" stop-opacity=".18"/><stop offset="1" stop-color="#7240e9" stop-opacity="0"/></radialGradient>
 '''
@@ -79,10 +79,10 @@ def save(name, width, height, body):
 def hero():
     body = ['<rect width="1200" height="900" fill="#090e1a"/>', grid(1200, 900), '<ellipse cx="410" cy="290" rx="400" ry="300" fill="url(#blueHalo)"/><ellipse cx="820" cy="650" rx="400" ry="300" fill="url(#violetHalo)"/>', pill(54, 45, 244, "ATTENTION SIGNALS / SOFTWARE")]
     body += [text(55, 161, "FOR ADVERTISERS", 12, "#00baff", 750, spacing=1.8), text(55, 511, "CONTENT IMPACT", 12, "#a88bff", 750, spacing=1.8)]
-    body += [panel(55, 190, 280, 182, "Your campaign", "Existing DSP + trading team", "#00baff", campaign_icon), panel(460, 190, 280, 182, "Attention insight", "Creative · placement · audience", "#7240e9", eye), panel(865, 190, 280, 182, "Media decision", "Compare and optimize", "#ffbf06", decision_icon)]
-    body += [panel(55, 540, 280, 182, "Your content", "Articles · posts · sponsorships", "#a88bff", article), panel(460, 540, 280, 182, "Reader journey", "Connected by MediaJel’s tag", "#7240e9", tag_icon), panel(865, 540, 280, 182, "Customer action", "Visit · sign-up · purchase", "#ffbf06", outcome)]
+    body += [panel(55, 190, 280, 182, "Your campaign", "Existing DSP + trading team", "#00baff", campaign_icon), panel(460, 190, 280, 182, "Attention insight", "Creative · placement · audience", "#7240e9", eye), panel(865, 190, 280, 182, "Media decision", "Compare and optimize", "#ff6b81", decision_icon)]
+    body += [panel(55, 540, 280, 182, "Your content", "Articles · posts · sponsorships", "#a88bff", article), panel(460, 540, 280, 182, "Reader journey", "Connected by MediaJel’s tag", "#7240e9", tag_icon), panel(865, 540, 280, 182, "Customer action", "Visit · sign-up · purchase", "#ff6b81", outcome)]
     body += ['''<path d="M335 281h125M740 281h125" stroke="url(#campaign)" stroke-width="3"/><path d="M335 631h125M740 631h125" stroke="url(#content)" stroke-width="3"/>
-    <g fill="#00baff" filter="url(#glow)"><circle cx="398" cy="281" r="4"/><circle cx="803" cy="281" r="4" fill="#7240e9"/></g><g fill="#a88bff" filter="url(#glow)"><circle cx="398" cy="631" r="4"/><circle cx="803" cy="631" r="4" fill="#ffbf06"/></g>
+    <g fill="#00baff" filter="url(#glow)"><circle cx="398" cy="281" r="4"/><circle cx="803" cy="281" r="4" fill="#7240e9"/></g><g fill="#a88bff" filter="url(#glow)"><circle cx="398" cy="631" r="4"/><circle cx="803" cy="631" r="4" fill="#ff6b81"/></g>
     <path d="m442 273 14 8-14 8M847 273l14 8-14 8M442 623l14 8-14 8M847 623l14 8-14 8" fill="none" stroke="#a3b1c8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>''']
     body += [text(600, 823, "SEE THE SIGNAL. UNDERSTAND THE OUTCOME.", 12, "#71809e", 700, "middle", 2)]
     save("attention-signals-hero", 1200, 900, "".join(body))
@@ -90,9 +90,9 @@ def hero():
 
 def content_impact():
     body = ['<rect width="900" height="650" fill="#090e1a"/>', grid(900, 650), '<ellipse cx="450" cy="310" rx="400" ry="290" fill="url(#violetHalo)"/>', pill(42, 35, 169, "CONTENT IMPACT", "#a88bff", "#17152b")]
-    body += ['''<g filter="url(#shadow)"><rect x="58" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/><rect x="600" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#ffbf06" stroke-opacity=".3"/></g>
+    body += ['''<g filter="url(#shadow)"><rect x="58" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/><rect x="600" y="135" width="242" height="342" rx="24" fill="#111a2e" stroke="#ff6b81" stroke-opacity=".3"/></g>
     <rect x="82" y="161" width="194" height="116" rx="12" fill="#1b1c39"/>''', article(179, 219, .9, "#b7a4ff"), text(88, 320, "ON YOUR SITE", 10, "#a88bff", 750, spacing=1.4), text(88, 352, "Article or sponsored story", 16, "#f1f5f9", 600), text(88, 384, "A person reads your content.", 12, "#8c9bb5", 450)]
-    body += [outcome(721, 213, 1.1, "#ffbf06"), text(628, 320, "ON ANOTHER SITE", 10, "#ffbf06", 750, spacing=1.4), text(628, 352, "A meaningful action", 16, "#f1f5f9", 600), text(628, 384, "Visit · sign-up · purchase", 12, "#8c9bb5", 450)]
+    body += [outcome(721, 213, 1.1, "#ff6b81"), text(628, 320, "ON ANOTHER SITE", 10, "#ff6b81", 750, spacing=1.4), text(628, 352, "A meaningful action", 16, "#f1f5f9", 600), text(628, 384, "Visit · sign-up · purchase", 12, "#8c9bb5", 450)]
     body += ['''<path d="M300 306C386 306 375 226 450 226s64 80 150 80" fill="none" stroke="#273149" stroke-width="16" stroke-linecap="round"/><path d="M300 306C386 306 375 226 450 226s64 80 150 80" fill="none" stroke="url(#content)" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/>
     <circle cx="450" cy="226" r="42" fill="#17152b" stroke="#a88bff" stroke-opacity=".6"/>''', tag_icon(450, 226, .8, "#b7a4ff"), text(450, 306, "MEDIAJEL TAG", 10, "#b7a4ff", 750, "middle", 1.3), text(450, 332, "connects the journey", 12, "#8c9bb5", 450, "middle"), text(450, 551, "Show sponsors what their audience went on to do.", 17, "#e2e8f0", 550, "middle"), text(450, 580, "Evidence for content sales, renewals, and upsells.", 13, "#71809e", 450, "middle")]
     save("content-impact-journey", 900, 650, "".join(body))

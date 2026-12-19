@@ -8,4 +8,4 @@
 </linearGradient>
 </defs><g transform="translate(0 0) scale(2)"><circle cx="64" cy="64" r="47" fill="none" stroke="url(#brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="220 76" transform="rotate(-42 64 64)"/>
     <circle cx="64" cy="64" r="28" fill="none" stroke="url(#brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="112 64" transform="rotate(138 64 64)"/>
-    <circle cx="64" cy="64" r="9" fill="url(#brand)"/><circle cx="102" cy="26" r="7" fill="#ffbf06"/></g></svg>
+    <circle cx="64" cy="64" r="9" fill="url(#brand)"/><circle cx="102" cy="26" r="7" fill="#ff6b81"/></g></svg>
